@@ -45,9 +45,8 @@ Launch Wireshark from the Windows Start menu. The welcome screen displays the av
 
 **Screenshot 1: Wireshark Welcome Screen**
 
-![Wireshark Welcome Screen](screenshots/01-wireshark-dashboard.png)
+<img width="938" height="498" alt="image" src="https://github.com/user-attachments/assets/a9dc30fb-80cf-4803-b984-8ffde47f8c12" />
 
-> Add your screenshot here: `screenshots/01-wireshark-dashboard.png`
 
 ### Step 2: Identify the Active Network Interface
 
@@ -57,9 +56,7 @@ Select Wi-Fi when connected over wireless, or Ethernet when using a wired connec
 
 **Screenshot 2: Selecting the Active Network Interface**
 
-![Network Interface Selection](screenshots/02-network-interface.png)
-
-> Add your screenshot here: `screenshots/02-network-interface.png`
+<img width="938" height="497" alt="image" src="https://github.com/user-attachments/assets/306c7a9a-4bac-43d6-9b1c-ec495da5b102" />
 
 ### Step 3: Start Live Packet Capture
 
@@ -77,9 +74,8 @@ The main packet-list columns normally include:
 
 **Screenshot 3: Live Packet Capture**
 
-![Live Packet Capture](screenshots/03-live-packet-capture.png)
+<img width="938" height="497" alt="image" src="https://github.com/user-attachments/assets/6012dbdb-7a21-4fce-88dd-e14e0d5ba138" />
 
-> Add your screenshot here: `screenshots/03-live-packet-capture.png`
 
 ### Step 4: Generate Sample Network Traffic
 
@@ -121,9 +117,8 @@ The exact packets depend on DNS caching, connection reuse, browser or system set
 
 **Screenshot 4: Traffic Generation in Command Prompt**
 
-![Traffic Generation](screenshots/04-traffic-generation.png)
+<img width="938" height="503" alt="image" src="https://github.com/user-attachments/assets/350b4c50-fb3a-4d80-9ae4-4663fb7336d6" />
 
-> Add your screenshot here: `screenshots/04-traffic-generation.png`
 
 ### Step 5: Stop the Capture
 
@@ -133,9 +128,8 @@ The capture stops, but the packets already collected remain available for inspec
 
 **Screenshot 5: Stopping Packet Capture**
 
-![Stop Capture](screenshots/05-stop-capture.png)
+<img width="938" height="484" alt="image" src="https://github.com/user-attachments/assets/6698813f-4b6b-4b92-a0bb-1a6bfdcac632" />
 
-> Add your screenshot here: `screenshots/05-stop-capture.png`
 
 ### Step 6: Apply Display Filters
 
@@ -165,9 +159,8 @@ tcp
 
 **Screenshot 6: TCP Display Filter**
 
-![TCP Display Filter](screenshots/06-tcp-filter.png)
+<img width="938" height="501" alt="image" src="https://github.com/user-attachments/assets/bb28e992-5b47-47d9-9a83-030bbf4d4a2c" />
 
-> Add your screenshot here: `screenshots/06-tcp-filter.png`
 
 #### DNS Display Filter
 
@@ -179,9 +172,8 @@ dns
 
 **Screenshot 7: DNS Display Filter**
 
-![DNS Display Filter](screenshots/07-dns-filter.png)
+<img width="938" height="503" alt="image" src="https://github.com/user-attachments/assets/8b2ab6c9-7a07-4bcb-9237-86f3ba5ccd6f" />
 
-> Add your screenshot here: `screenshots/07-dns-filter.png`
 
 ### Step 7: Save the Packet Capture
 
@@ -203,9 +195,7 @@ Before publishing a capture to GitHub, review it for private IP details, hostnam
 
 **Screenshot 8: Saving the Packet Capture**
 
-![Saving PCAPNG File](screenshots/08-save-capture.png)
-
-> Add your screenshot here: `screenshots/08-save-capture.png`
+<img width="938" height="498" alt="image" src="https://github.com/user-attachments/assets/c268601f-b17c-4a32-b2db-0984cee70477" />
 
 ## 6. Result
 
